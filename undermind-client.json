@@ -1,1 +1,9 @@
-undermind-client.json
+{
+  "client_id": "https://raw.githubusercontent.com/li-fenghua/undermind-mcp/main/undermind-client.json",
+  "client_name": "WorkBuddy Undermind Bridge",
+  "redirect_uris": ["http://localhost:3334/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
